@@ -1,9 +1,20 @@
+<<<<<<< HEAD
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>cgiproject</groupId>
   <artifactId>Ecomproject</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 
+=======
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+         
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>CGI_TRAINING</groupId>
+    <artifactId>MyMavenProject</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+>>>>>>> 2b366a27e8d0ae54ed6f4921075b6b0ca91f5259
 
     <dependencies>
         <!-- Selenium -->
@@ -35,6 +46,7 @@
     <version>4.13.1</version>
     <scope>test</scope>
 </dependency>
+<<<<<<< HEAD
 
 <!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
 <dependency>
@@ -59,3 +71,7 @@
     </dependencies>
 </project>
 
+=======
+    </dependencies>
+</project>
+>>>>>>> 2b366a27e8d0ae54ed6f4921075b6b0ca91f5259

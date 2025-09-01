@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>Ecomproject</name>
+=======
+	<name>MyMavenProject</name>
+>>>>>>> 2b366a27e8d0ae54ed6f4921075b6b0ca91f5259
 	<comment></comment>
 	<projects>
 	</projects>
