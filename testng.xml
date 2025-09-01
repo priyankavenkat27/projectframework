@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="EcommerceRegressionSuite" parallel="false">
+
+    <!-- You can pass default browser from here -->
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Regression Tests">
+        <classes>
+            <class name="com.ecommerce.tests.HomePageTest"/>
+            <class name="com.ecommerce.tests.TestCasesPageTest"/>
+            <class name="com.ecommerce.tests.ApiTestingPageTest"/>
+            <class name="com.ecommerce.tests.ContactUsPageTest"/>
+        </classes>
+    </test>
+
+</suite>
